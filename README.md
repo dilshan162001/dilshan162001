@@ -7,9 +7,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dilshan162001" alt="dilshan162001" /></a> </p>
 
-- 🔭 I’m currently working on [Zyfii](https://www.zyfii.com/)
-
-- 🌱 I’m currently learning **flutter,React native,java**
+- 🌱 I’m currently learning **flutter,React native,java,Docker,Python**
 
 - 🤝 I’m looking for help with **DevOps, UI/UX**
 
