@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="./assets/cyber-hacker.gif"
+    src="./assets/Neon Hacker Terminal Access Sequence.gif"
     width="100%"
     alt="Cybersecurity Hacker Animation"
   />
