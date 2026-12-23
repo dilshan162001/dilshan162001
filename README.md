@@ -6,10 +6,13 @@
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Full-Stack+Development;Exploring+Cybersecurity;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Building+Digital+Experiences;Full-Stack+Development;Exploring+Cybersecurity;Learning+Something+New+Every+Day)" alt="Typing SVG" />
 \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00D9FF&height=180&section=header&text=Welcome%20to%20my%20Profile&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:00D9FF\&height=180\&section=header\&text=Welcome%20to%20my%20Profile\&fontSize=32\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%" />
-\</p>
-
+<p align="center">
+  <img
+    src="./assets/cyber-hacker.gif"
+    width="100%"
+    alt="Cybersecurity Hacker Animation"
+  />
+</p>
 ## 🧑‍💻 About Me
 
 ```yaml
