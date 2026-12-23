@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/dilshan162001/dilshan162001/main/Neon%20Hacker%20Terminal%20Access%20Sequence.gif"
+    src="https://raw.githubusercontent.com/dilshan162001/dilshan162001/main/assets/Neon%20Hacker%20Terminal%20Access%20Sequence.gif"
     width="100%"
     alt="Neon Hacker Terminal Animation"
   />
