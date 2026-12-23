@@ -6,9 +6,7 @@
 
 \<!-- CYBER HACKER ANIMATION -->
 
-\<p align="center">
-&#x20; \<img src="./Neon%20Hacker%20Terminal%20Access%20Sequence.gif" width="100%" alt="Neon Hacker Terminal Animation" />
-\</p>
+\<p align="center">   \<img src="./Neon%20Hacker%20Terminal%20Access%20Sequence.gif" width="100%" alt="Neon Hacker Terminal Animation" /> \</p>
 
 ---
 
@@ -47,11 +45,13 @@ goal: Building impactful technology solutions
 
 ### 💻 Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,dart](https://skillicons.dev/icons?i=js,ts,python,java,dart)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,dart,c,cpp,kotlin](https://skillicons.dev/icons?i=js,ts,python,java,dart,c,cpp,kotlin)" /> \</p>
 
 ### 🌐 Web & Mobile Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,nodejs,html,css](https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,nodejs,html,css)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,nodejs,express,html,css](https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,nodejs,express,html,css)" />
+\</p>
 
 ### 🗄️ Database & Backend
 
@@ -61,43 +61,15 @@ goal: Building impactful technology solutions
 
 ### ⚙️ DevOps, Networking & Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,git,github,linux,figma,vscode](https://skillicons.dev/icons?i=docker,git,github,linux,figma,vscode)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,linux,azure,figma,vscode,postman](https://skillicons.dev/icons?i=docker,git,github,linux,azure,figma,vscode,postman)" />
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%">
-\<h3>🌱 Govi Saru\</h3>
-\<p>AI and IoT-enabled Smart Farming Decision Support System designed to support Sri Lankan farmers.\</p>
-\<strong>Tech:\</strong> Python • Machine Learning • IoT
-\</td>
-
-\<td width="50%">
-\<h3>🛡️ Guardian SOS\</h3>
-\<p>An emergency alert platform designed to help Sri Lankan overseas workers request assistance.\</p>
-\<strong>Tech:\</strong> Flutter • Firebase • Node.js
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%">
-\<h3>⚡ Speedora Plus\</h3>
-\<p>A modern internet speed testing platform with a clean, responsive user interface.\</p>
-\<strong>Tech:\</strong> React • TypeScript • Tailwind CSS
-\<br/>
-\<a href="[https://speedora-mu.vercel.app/](https://speedora-mu.vercel.app/)">Live Demo\</a>
-\</td>
-
-\<td width="50%">
-\<h3>🛒 Kapruka Fruit & Juice Bar\</h3>
-\<p>A modern e-commerce concept focused on fresh fruits and juice products.\</p>
-\<strong>Tech:\</strong> Next.js • PostgreSQL • Prisma
-\</td>
-\</tr>
-\</table>
+\<table> \<tr> \<td width="50%"> \<h3>🌱 Govi Saru\</h3> \<p>AI and IoT-enabled Smart Farming Decision Support System designed to support Sri Lankan farmers.\</p> \<strong>Tech:\</strong> Python • Machine Learning • IoT \</td> \<td width="50%"> \<h3>🛡️ Guardian SOS\</h3> \<p>An emergency alert platform designed to help Sri Lankan overseas workers request assistance.\</p> \<strong>Tech:\</strong> Flutter • Firebase • Node.js \</td> \</tr> \<tr> \<td width="50%"> \<h3>⚡ Speedora Plus\</h3> \<p>A modern internet speed testing platform with a clean, responsive user interface.\</p> \<strong>Tech:\</strong> React • TypeScript • Tailwind CSS \<br/> \<a href="[https://speedora-mu.vercel.app/](https://speedora-mu.vercel.app/)">Live Demo\</a> \</td> \<td width="50%"> \<h3>🛒 Kapruka Fruit & Juice Bar\</h3> \<p>A modern e-commerce concept focused on fresh fruits and juice products.\</p> \<strong>Tech:\</strong> Next.js • PostgreSQL • Prisma \</td> \</tr> \</table>
 
 ---
 
@@ -124,28 +96,16 @@ goal: Building impactful technology solutions
 
 ## 🌐 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://linkedin.com/in/tharusha-dilshan](https://linkedin.com/in/tharusha-dilshan)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/dilshan162001](https://github.com/dilshan162001)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.behance.net/tharushadilshan2001](https://www.behance.net/tharushadilshan2001)">
-&#x20;   \<img src="[https://cdn.simpleicons.org/behance/1769FF](https://cdn.simpleicons.org/behance/1769FF)" width="45" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/tharu_16\_](https://instagram.com/tharu_16_)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="45" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:dtharusha888\@gmail.com">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://linkedin.com/in/tharusha-dilshan](https://linkedin.com/in/tharusha-dilshan)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" />   \</a>   \<a href="[https://github.com/dilshan162001](https://github.com/dilshan162001)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" />   \</a>   \<a href="[https://www.behance.net/tharushadilshan2001](https://www.behance.net/tharushadilshan2001)">     \<img src="[https://cdn.simpleicons.org/behance/1769FF](https://cdn.simpleicons.org/behance/1769FF)" width="45" />   \</a>   \<a href="[https://instagram.com/tharu_16\_](https://instagram.com/tharu_16_)">     \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="45" />   \</a>   \<a href="mailto\:dtharusha888\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45" />   \</a> \</p>
 
 ---
 
 \<p align="center">
 &#x20; \<i>"Turning ideas into technology, and technology into impact."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=dilshan162001&label=Profile%20Views&color=00D9FF&style=flat](https://komarev.com/ghpvc/?username=dilshan162001\&label=Profile%20Views\&color=00D9FF\&style=flat)" />
 \</p>
 
 \<p align="center">
