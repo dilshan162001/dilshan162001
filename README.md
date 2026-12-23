@@ -8,9 +8,9 @@
 
 <p align="center">
   <img
-    src="./assets/Neon Hacker Terminal Access Sequence.gif"
+    src="https://raw.githubusercontent.com/dilshan162001/dilshan162001/main/Neon%20Hacker%20Terminal%20Access%20Sequence.gif"
     width="100%"
-    alt="Cybersecurity Hacker Animation"
+    alt="Neon Hacker Terminal Animation"
   />
 </p>
 ## 🧑‍💻 About Me
